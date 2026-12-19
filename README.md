@@ -5,7 +5,7 @@ Built with **Node.js**, **Express**, **MongoDB**, and **Cloudinary** for image s
 
 ---
 
-## Features.
+## Features
 - **Add, Edit, and Delete Listings** easily
 - **Image Upload** via Cloudinary
 - **User Authentication** with Passport.js
